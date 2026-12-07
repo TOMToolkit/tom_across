@@ -17,6 +17,7 @@ def boot_django():
     settings.configure(
         BASE_DIR=BASE_DIR,
         DEBUG=True,
+        TARGET_TYPE='SIDEREAL',
         DATABASES={
             'default': {
                 'ENGINE': 'django.db.backends.sqlite3',
